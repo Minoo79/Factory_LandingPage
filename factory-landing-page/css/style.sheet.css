@@ -1,0 +1,228 @@
+.body{
+    background-color: white;
+}
+.dark-mode{
+    width: 120px;
+    height: 37px;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid rgb(0, 76, 255);
+    color: rgb(0, 76, 255);
+    border-radius: 7px;
+    margin-left: 10px;
+    text-decoration: none;
+    text-align: center;
+}
+.dark-mode:hover{
+    background-color: rgb(0, 76, 255);
+    color: white;
+}
+.textstyle{
+    width: 50%;
+    padding: 10%;
+    background-color: white;
+    height: 600px;
+    opacity: 80%;
+}
+.insidetextstyle {
+    font-size: 30pt;
+}
+.bgstyle {
+    background-image: url(../images/storage2.jpg);
+    background-size: cover;
+    width: 100%;
+    height: 600px;
+}
+.btnstyle {
+    text-decoration: none;
+    padding: 3%;
+    width: max-content;
+    height: 30px;
+    background-color: rgb(0, 76, 255);
+    color: white;
+}
+.servicesstyle {
+    margin-top: 5%;
+    text-align: center;
+    padding: 5%;
+}
+.text01{
+    font-size: small;
+    color: rgb(0, 76, 255);
+}
+.text02 {
+    font-size: 20pt;
+    font-weight: bold;
+}
+.text03{
+    color: gray;
+}
+
+.capthionstyle{
+    width: 60%;
+    margin-top: 5%;
+    margin-left: 20%;
+}
+.captionimg{
+    width: 100%;
+}
+.moreabout{
+    padding: 2%;
+    background-color: rgb(245, 248, 255);
+}
+
+
+.lastprojectstyle{
+    width: 100%;
+    margin-top: 5%;
+    margin-left: 10%;
+}
+.imgproject{
+    width: 80%;
+}
+.bg-style{
+    background-color: rgb(0, 145, 255);
+}
+.alltextstyle {
+    padding: 1% 2% 1% 2%;
+    color: white;
+}
+.alltextstyle02{
+    padding: 1% 2% 1% 2%;
+    color: rgb(163, 224, 255);
+}
+
+
+
+.commentsection{
+    background-image: url(../images/storage4.jpg);
+}
+.commentstyle{
+    text-align: left;
+    background-color: white;
+    font-size: 14pt;
+    padding: 5%;
+    width: 40%;
+    height: max-content;
+    margin-left: 30%;
+    margin-top: 100px;
+}
+.commentimg{
+    width: 50%;
+    padding: 2%;
+}
+
+
+.locstyle{
+    padding: 2%;
+    background-color: rgb(241, 241, 241);
+}
+.bg-style2{
+    background-color: rgb(0, 128, 255);
+    color: white;
+    padding: 5%;
+    opacity: 80%;
+    width: 550px;
+    margin-left: 0.5%;
+}
+.bg-style3{
+    background-color: white;
+    padding: 5%;
+    height: 460px;
+    overflow-y: auto;
+}
+.location{
+    width:550px;
+    height:250px;
+}
+
+
+.licenses{
+    margin-top: 100px;
+    margin-left: 150px;
+}
+.licenseeimg{
+    width: 100px;
+    height: 100px;
+}
+.licensee-text{
+    font-weight: bold;
+    margin-left: 0%;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+
+.footer-style {
+    background-color: black;
+    color: white;
+    padding: 2%;
+    margin-top: 100px;
+    opacity: 80%;
+}
+.footerlink{
+    text-decoration: none;
+    color: white;
+}
+.footerlink:hover{
+    font-size: 16pt;
+}
+
+
+
+@media only screen and (max-width: 768px) {
+    .servicesstyle{
+        margin-top: 30%;
+    }
+    .moreabout{
+        margin-left: 4%;
+    }
+    .lastprojectstyle{
+        margin-left: 3%;
+        text-align: justify;
+    }
+    .imgproject{
+        margin-top: 3%;
+    }
+    .commentstyle{
+        width: 80%;
+        margin-left: 10%;
+    }
+    .location{
+        width: 400px;
+    }
+    .bg-style3{
+        margin-top: 10%;
+    }
+    .locstyle{
+        margin-left: 0;
+    }
+    .bg-style2{
+        margin-left: 0%;
+    }
+    .capthionstyle{
+        width: 90%;
+        margin-left: 3%;
+    }
+    .lastprojectstyle{
+        width: 100%;
+        margin-left: 0%;
+        margin-top: 100px;
+    }
+    .imgproject{
+        width: 100%;
+    }
+    .licenses{
+        margin-left: 0;
+    }
+    .licenseeimg{
+        width: 100px;
+        height: 100px;
+    }
+    .licensee-text{
+        margin-left: 0;
+        text-align: center;
+        font-size: 10pt;
+    }
+    .footer-style{
+        padding: 5%;
+    }
+}
